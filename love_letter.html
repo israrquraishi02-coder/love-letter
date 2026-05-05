@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To My Love, Jaweria Sameen Qurashi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Great+Vibes&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body { height: 100%; background: #0e0505; }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a0a0a 0%, #2d1010 40%, #1a0a0a 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+      position: relative;
+      overflow-x: hidden;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .petal {
+      position: fixed;
+      opacity: 0;
+      animation: fall linear infinite;
+      pointer-events: none;
+      font-size: 13px;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0%   { transform: translateY(-40px) rotate(0deg);   opacity: 0.7; }
+      80%  { opacity: 0.4; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+
+    .glow-bg {
+      position: fixed;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(180,60,30,0.07) 0%, transparent 70%);
+      top: 50%; left: 50%; transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      background: radial-gradient(ellipse at 30% 20%, #2c1810 0%, #150808 60%, #0e0505 100%);
+      border: 1px solid rgba(180,130,80,0.35);
+      border-radius: 2px;
+      padding: 3.5rem 4rem;
+      max-width: 620px;
+      width: 100%;
+      box-shadow: 0 0 80px rgba(180,80,40,0.14), inset 0 0 50px rgba(0,0,0,0.45);
+      text-align: center;
+      animation: fadeUp 1.2s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .corner { position: absolute; width: 44px; height: 44px; opacity: 0.55; }
+    .corner svg { width: 100%; height: 100%; }
+    .tl { top: 10px; left: 10px; }
+    .tr { top: 10px; right: 10px; transform: scaleX(-1); }
+    .bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+    .br { bottom: 10px; right: 10px; transform: scale(-1); }
+
+    .ornament-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 1.8rem;
+    }
+    .orn-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(180,130,70,0.55), transparent);
+    }
+    .heart {
+      color: #c0392b;
+      font-size: 14px;
+      text-shadow: 0 0 10px rgba(192,57,43,0.8);
+      animation: pulse 2.5s ease-in-out infinite;
+      display: inline-block;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1);   opacity: 0.8; }
+      50%       { transform: scale(1.2); opacity: 1;   }
+    }
+
+    .title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.6rem;
+      color: #d4a06a;
+      line-height: 1.4;
+      text-shadow: 0 0 24px rgba(180,100,40,0.35);
+      animation: fadeUp 1.4s ease 0.2s both;
+      margin-bottom: 1.8rem;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 0 auto 2rem;
+      width: 65%;
+    }
+    .div-line { flex: 1; height: 1px; background: linear-gradient(to right, transparent, rgba(180,130,70,0.4)); }
+    .div-line.r { background: linear-gradient(to left, transparent, rgba(180,130,70,0.4)); }
+    .diamond { width: 7px; height: 7px; background: #b8935a; transform: rotate(45deg); opacity: 0.7; }
+
+    .message {
+      font-style: italic;
+      font-weight: 300;
+      font-size: 1.15rem;
+      color: #d4bfa0;
+      line-height: 2.1;
+      letter-spacing: 0.018em;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.55);
+      animation: fadeUp 1.6s ease 0.5s both;
+    }
+
+    .ornament-bottom {
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .signature {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.8rem;
+      color: #c4924c;
+      margin-top: 1.5rem;
+      opacity: 0.85;
+      animation: fadeUp 1.8s ease 0.8s both;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="glow-bg"></div>
+
+  <div class="card">
+    <div class="corner tl"><svg viewBox="0 0 40 40" fill="none"><path d="M2 38 Q2 2 38 2" stroke="#b8935a" stroke-width="0.8"/><path d="M2 30 Q10 2 30 2" stroke="#b8935a" stroke-width="0.4" opacity="0.5"/><circle cx="2" cy="2" r="2" fill="#b8935a" opacity="0.7"/><circle cx="2" cy="38" r="1.5" fill="#b8935a" opacity="0.5"/><circle cx="38" cy="2" r="1.5" fill="#b8935a" opacity="0.5"/></svg></div>
+    <div class="corner tr"><svg viewBox="0 0 40 40" fill="none"><path d="M2 38 Q2 2 38 2" stroke="#b8935a" stroke-width="0.8"/><path d="M2 30 Q10 2 30 2" stroke="#b8935a" stroke-width="0.4" opacity="0.5"/><circle cx="2" cy="2" r="2" fill="#b8935a" opacity="0.7"/><circle cx="2" cy="38" r="1.5" fill="#b8935a" opacity="0.5"/><circle cx="38" cy="2" r="1.5" fill="#b8935a" opacity="0.5"/></svg></div>
+    <div class="corner bl"><svg viewBox="0 0 40 40" fill="none"><path d="M2 38 Q2 2 38 2" stroke="#b8935a" stroke-width="0.8"/><path d="M2 30 Q10 2 30 2" stroke="#b8935a" stroke-width="0.4" opacity="0.5"/><circle cx="2" cy="2" r="2" fill="#b8935a" opacity="0.7"/><circle cx="2" cy="38" r="1.5" fill="#b8935a" opacity="0.5"/><circle cx="38" cy="2" r="1.5" fill="#b8935a" opacity="0.5"/></svg></div>
+    <div class="corner br"><svg viewBox="0 0 40 40" fill="none"><path d="M2 38 Q2 2 38 2" stroke="#b8935a" stroke-width="0.8"/><path d="M2 30 Q10 2 30 2" stroke="#b8935a" stroke-width="0.4" opacity="0.5"/><circle cx="2" cy="2" r="2" fill="#b8935a" opacity="0.7"/><circle cx="2" cy="38" r="1.5" fill="#b8935a" opacity="0.5"/><circle cx="38" cy="2" r="1.5" fill="#b8935a" opacity="0.5"/></svg></div>
+
+    <div class="ornament-row">
+      <div class="orn-line"></div>
+      <span class="heart">♥</span>
+      <div class="orn-line" style="background: linear-gradient(to left, transparent, rgba(180,130,70,0.55), transparent);"></div>
+    </div>
+
+    <div class="title">To my love, Jaweria Sameen Qurashi, my princess</div>
+
+    <div class="divider">
+      <div class="div-line"></div>
+      <div class="diamond"></div>
+      <div class="div-line r"></div>
+    </div>
+
+    <p class="message">
+      From the moment I wake until the quiet hours when the world falls still, my thoughts circle back to you, like the tide that cannot help but return to the shore, you are not just someone I love, you are the very rhythm of my heart, the reason my soul feels at home in this vast universe.
+    </p>
+
+    <div class="ornament-bottom">
+      <div class="orn-line"></div>
+      <span class="heart" style="font-size:11px; animation-delay:0.6s;">♥</span>
+      <div class="orn-line" style="background: linear-gradient(to left, transparent, rgba(180,130,70,0.55), transparent);"></div>
+    </div>
+
+    <div class="signature">From your lover boy, forever yours</div>
+  </div>
+
+  <script>
+    for (let i = 0; i < 18; i++) {
+      const p = document.createElement('div');
+      p.className = 'petal';
+      p.textContent = '✿';
+      p.style.left = (Math.random() * 100) + 'vw';
+      p.style.fontSize = (8 + Math.random() * 9) + 'px';
+      p.style.animationDuration = (7 + Math.random() * 9) + 's';
+      p.style.animationDelay = (Math.random() * 10) + 's';
+      p.style.color = Math.random() > 0.5 ? '#c0392b' : '#d4a06a';
+      document.body.appendChild(p);
+    }
+  </script>
+</body>
+</html>
